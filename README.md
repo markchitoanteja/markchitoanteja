@@ -54,7 +54,7 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=markchitoant
 alt="Most Used Languages">
 
 <img width="100%"
-src="[https://github-readme-activity-graph.vercel.app/graph?username=markchitoanteja&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=markchitoanteja&theme=tokyo-night&hide_border=true)"
+src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=markchitoanteja&theme=tokyo-night&hide_border=true"
 alt="Contribution Graph">
 
 </div>
